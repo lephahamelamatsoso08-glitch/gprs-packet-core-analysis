@@ -1,0 +1,14 @@
+# Keep raw recordings and course submissions private
+*.pcap
+*.pcapng
+*.cap
+*.pcap.gz
+*.pcapng.gz
+*.cap.gz
+*.zip
+*.docx
+*.pdf
+*.log
+*.env
+/private/
+!/evidence/captures/gprs-gn-public.pcapng

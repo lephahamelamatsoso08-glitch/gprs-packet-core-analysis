@@ -1,0 +1,11 @@
+public_frame,original_frame,original_relative_seconds,public_relative_seconds,observation
+1,550,392.443111225,0.000000000,GTP-C Echo Request
+2,551,392.443334340,0.000223115,GTP-C Echo Response
+3,552,392.443489189,0.000377964,Create PDP Context Request
+4,553,392.443692855,0.000581630,Create PDP Context Response
+5,19699,1839.768280099,1447.325168874,Tunneled local ICMP Echo Request
+6,19702,1839.768557224,1447.325445999,Tunneled local ICMP Echo Reply
+7,85183,3256.031434878,2863.588323653,Tunneled outbound ICMP Echo Request
+8,85184,3256.031643931,2863.588532706,Forwarded ICMP Echo Request after NAT
+9,85185,3256.046037699,2863.602926474,Incoming ICMP Echo Reply at the GGSN
+10,85186,3256.046217351,2863.603106126,Tunneled ICMP Echo Reply toward the SGSN
